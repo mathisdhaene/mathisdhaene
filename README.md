@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Mathis D'Haene
 
-<!--
-**mathisdhaene/mathisdhaene** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+PhD student at LAAS-CNRS and CNRS-AIST JRL.
 
-Here are some ideas to get you started:
+## Research Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Human-Robot Interaction (HRI)
+- Markerless Motion Capture
+- 3D Human Mesh Recovery
+- Omnidirectional Vision
+- Biomechanics
+- Real-Time Human Tracking
+
+## Current Projects
+
+- PANORAMICS: Human Mesh Recovery from 360° Images
+- Real-Time Inverse Kinematics with OpenSim and RTOSIM
+
+## Links
+
+- GitHub: https://github.com/mathisdhaene
